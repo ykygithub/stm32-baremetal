@@ -1,0 +1,14 @@
+# CubeIDE 编译产物，不进仓库
+Debug/
+build/
+*.o
+*.d
+*.elf
+*.map
+*.lst
+*.hex
+*.bin
+
+# Eclipse/CubeIDE 缓存
+.metadata/
+*.launch
